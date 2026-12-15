@@ -3,25 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Bored Walk Creations</title>
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <title>Rent GPU Time | Contact BWC Pro</title>
+    <meta name="description" content="Request dual RTX 5080 or RTX PRO 6000 rental time. Tell us your workload and we will reply within 24 hours.">
+    <link rel="canonical" href="https://bwcpro.com/contact.html">
+    <meta property="og:title" content="Rent GPU Time | Contact BWC Pro">
+    <meta property="og:description" content="Request dual RTX 5080 or RTX PRO 6000 rental time. Tell us your workload and we will reply within 24 hours.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bwcpro.com/contact.html">
+    <meta property="og:image" content="https://bwcpro.com/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
-    <style>
-        .form-success {
-            display: none;
-            text-align: center;
-            padding: 3rem 2rem;
-            background: #111;
-            border-radius: 16px;
-            border: 1px solid #222;
-        }
-        .form-success h3 {
-            color: #00ff9f;
-            margin-bottom: 1rem;
-        }
-    </style>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <nav>
         <div class="nav-container">
             <a href="index.html" class="logo">Bored Walk Creations</a>
@@ -29,68 +24,65 @@
                 <a href="index.html">Home</a>
                 <a href="hardware.html">Hardware</a>
                 <a href="about.html">About</a>
-                <a href="contact.html" class="active">Contact</a>
+                <a href="contact.html" class="active" aria-current="page">Contact</a>
             </div>
         </div>
     </nav>
 
-    <div class="container">
-        <h1>Get In Touch</h1>
-        
-        <div class="section">
-            <h2>Send a Message</h2>
-            <p style="max-width: 600px; color: #ccc; margin-bottom: 2rem;">
-                Interested in renting dual RTX 5080, dual RTX PRO 6000 Max-Q, or dual RTX PRO 6000 Workstation time? 
-                Fill out the form below with your workload and I’ll get back to you within 24 hours.
-            </p>
+    <main id="main">
+        <div class="container">
+            <h1>Get In Touch</h1>
 
-            <!-- Success Message (hidden by default) -->
-            <div id="form-success" class="form-success">
-                <h3>Thank you!</h3>
-                <p>Your message has been sent. I’ll get back to you within 24 hours.</p>
+            <div class="block">
+                <h2>Send a Message</h2>
+                <p id="form-intro" class="form-intro">
+                    Interested in renting dual RTX 5080, dual RTX PRO 6000 Max-Q, or dual RTX PRO 6000 Workstation time?
+                    Fill out the form below with your workload and we will get back to you within 24 hours.
+                </p>
+
+                <div id="form-success" class="form-success" hidden>
+                    <h3 id="form-success-title" tabindex="-1">Thank you!</h3>
+                    <p>Your message has been sent. We will get back to you within 24 hours.</p>
+                </div>
+
+                <p id="form-status" class="form-status" role="status"></p>
+
+                <form id="contact-form" action="https://formspree.io/f/xvznevyo" method="POST">
+                    <div class="form-grid">
+                        <div>
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+
+                        <div>
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+
+                        <div>
+                            <label for="workload">What are you planning to use it for?</label>
+                            <input type="text" id="workload" name="workload" placeholder="AI training, rendering, development, etc.">
+                        </div>
+
+                        <div>
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" id="submit-btn" class="btn btn-primary">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
             </div>
 
-            <!-- Contact Form -->
-            <form id="contact-form" action="https://formspree.io/f/xvznevyo" method="POST">
-                <div style="display: grid; gap: 1.25rem; max-width: 600px;">
-                    
-                    <div>
-                        <label for="name" style="display: block; margin-bottom: 0.5rem; color: #d1d5db;">Name</label>
-                        <input type="text" id="name" name="name" required 
-                               style="width: 100%; padding: 12px; background: #111; border: 1px solid #333; border-radius: 8px; color: #e5e5e5; font-size: 1rem;">
-                    </div>
-
-                    <div>
-                        <label for="email" style="display: block; margin-bottom: 0.5rem; color: #d1d5db;">Email Address</label>
-                        <input type="email" id="email" name="email" required 
-                               style="width: 100%; padding: 12px; background: #111; border: 1px solid #333; border-radius: 8px; color: #e5e5e5; font-size: 1rem;">
-                    </div>
-
-                    <div>
-                        <label for="workload" style="display: block; margin-bottom: 0.5rem; color: #d1d5db;">What are you planning to use it for?</label>
-                        <input type="text" id="workload" name="workload" placeholder="AI training, rendering, development, etc."
-                               style="width: 100%; padding: 12px; background: #111; border: 1px solid #333; border-radius: 8px; color: #e5e5e5; font-size: 1rem;">
-                    </div>
-
-                    <div>
-                        <label for="message" style="display: block; margin-bottom: 0.5rem; color: #d1d5db;">Message</label>
-                        <textarea id="message" name="message" rows="6" required
-                                  style="width: 100%; padding: 12px; background: #111; border: 1px solid #333; border-radius: 8px; color: #e5e5e5; font-size: 1rem; resize: vertical;"></textarea>
-                    </div>
-
-                    <button type="submit" id="submit-btn" class="btn btn-primary" style="justify-self: start; padding: 14px 40px; border: none; cursor: pointer;">
-                        Send Message
-                    </button>
-                </div>
-            </form>
+            <div class="block">
+                <h2>Direct Contact</h2>
+                <p><strong>Email:</strong> <a class="contact-link" href="mailto:mike@bwcpro.com">mike@bwcpro.com</a></p>
+                <p>We typically respond within 24 hours.</p>
+            </div>
         </div>
-
-        <div class="section">
-            <h2>Direct Contact</h2>
-            <p><strong>Email:</strong> <a href="mailto:mike@bwcpro.com" style="color: #00ff9f;">mike@bwcpro.com</a></p>
-            <p style="color: #ccc;">I typically respond within 24 hours.</p>
-        </div>
-    </div>
+    </main>
 
     <footer>
         <div class="container">
@@ -101,40 +93,48 @@
 
     <script>
         const form = document.getElementById('contact-form');
+        const intro = document.getElementById('form-intro');
         const successMessage = document.getElementById('form-success');
+        const successTitle = document.getElementById('form-success-title');
+        const status = document.getElementById('form-status');
         const submitBtn = document.getElementById('submit-btn');
 
-        form.addEventListener('submit', async function(e) {
+        form.addEventListener('submit', async function (e) {
             e.preventDefault();
-            
+            status.textContent = '';
             submitBtn.disabled = true;
+            submitBtn.setAttribute('aria-busy', 'true');
             submitBtn.textContent = 'Sending...';
-
-            const formData = new FormData(form);
 
             try {
                 const response = await fetch(form.action, {
                     method: 'POST',
-                    body: formData,
+                    body: new FormData(form),
                     headers: {
                         'Accept': 'application/json'
                     }
                 });
 
                 if (response.ok) {
-                    form.style.display = 'none';
-                    successMessage.style.display = 'block';
+                    form.hidden = true;
+                    intro.hidden = true;
+                    successMessage.hidden = false;
+                    successTitle.focus();
                 } else {
-                    alert('Oops! There was a problem submitting your form. Please try again or email me directly.');
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = 'Send Message';
+                    showError('There was a problem submitting your form. Please try again or email us at mike@bwcpro.com.');
                 }
             } catch (error) {
-                alert('There was a network error. Please try again or email me directly at mike@bwcpro.com');
-                submitBtn.disabled = false;
-                submitBtn.textContent = 'Send Message';
+                showError('There was a network error. Please try again or email us at mike@bwcpro.com.');
             }
         });
+
+        function showError(message) {
+            status.textContent = message;
+            submitBtn.disabled = false;
+            submitBtn.removeAttribute('aria-busy');
+            submitBtn.textContent = 'Send Message';
+            status.scrollIntoView({ block: 'nearest' });
+        }
     </script>
 </body>
 </html>

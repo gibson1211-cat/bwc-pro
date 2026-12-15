@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Easter egg, not a public page.
+Disallow: /admin.html
+
+Sitemap: https://bwcpro.com/sitemap.xml
